@@ -9,4 +9,9 @@ public class MainController {
     String showHomepage(){
         return "index";
     }
+
+    @GetMapping("/persons")
+    String kjbcPIUHVKJBC(){
+        return "persons";
+    }
 }
